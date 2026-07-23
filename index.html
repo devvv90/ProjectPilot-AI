@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ProjectPilot AI</title>
+<link rel="stylesheet" href="css/landing.css" />
+<link rel="stylesheet" href="css/app.css" />
+</head>
+<body>
+
+  <!-- ===================== LANDING VIEW ===================== -->
+  <div id="landingView" class="landing">
+    <nav class="nav">
+      <div class="nav-logo">✨ ProjectPilot <span>AI</span></div>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#samples">Examples</a>
+      </div>
+      <button class="btn-primary nav-cta" id="navStartBtn">Start Recommending</button>
+    </nav>
+
+    <header class="hero">
+      <div class="hero-text">
+        <span class="hero-eyebrow">AI-Powered Project Discovery</span>
+        <h1>Turn your skills into your next <span class="grad-text">interview-winning project</span></h1>
+        <p>ProjectPilot AI chats with you like a mentor, understands your stack and goals, and generates five personalized, resume-worthy project ideas — no forms, no generic to-do apps.</p>
+        <div class="hero-actions">
+          <button class="btn-primary btn-lg" id="startRecommendingBtn">Start Recommending →</button>
+          <button class="btn-secondary btn-lg" id="viewSavedBtn">View Saved Projects</button>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 400 400" class="hero-svg">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#7c3aed"/>
+              <stop offset="100%" stop-color="#2563eb"/>
+            </linearGradient>
+          </defs>
+          <circle cx="200" cy="200" r="150" fill="url(#g1)" opacity="0.25">
+            <animate attributeName="r" values="150;165;150" dur="6s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="200" cy="200" r="100" fill="none" stroke="url(#g1)" stroke-width="2" opacity="0.5"/>
+          <circle cx="130" cy="140" r="10" fill="#c4b5fd"/>
+          <circle cx="280" cy="180" r="14" fill="#93c5fd"/>
+          <circle cx="220" cy="290" r="8" fill="#f0abfc"/>
+          <path d="M130 140 L200 200 L280 180 M200 200 L220 290" stroke="#c4b5fd" stroke-width="1.5" opacity="0.6"/>
+        </svg>
+      </div>
+    </header>
+
+    <section class="features" id="features">
+      <h2>Everything you'd expect from a real AI product</h2>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div class="feature-icon">💬</div>
+          <h3>Conversational, not a form</h3>
+          <p>Tell it what you know and what you want in plain English — it asks only for what's missing.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🎯</div>
+          <h3>Interview-grade ideas</h3>
+          <p>No calculators or to-do apps — every suggestion solves a real problem worth putting on a resume.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📚</div>
+          <h3>Full project breakdowns</h3>
+          <p>Problem statement, architecture, features, and resume value — before you commit to building.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💾</div>
+          <h3>Everything saved locally</h3>
+          <p>Chat history and saved projects persist in your browser — no account needed.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-it-works" id="how-it-works">
+      <h2>How it works</h2>
+      <div class="steps">
+        <div class="step"><span class="step-num">1</span><h4>Tell it about you</h4><p>Skills, interests, and career goal — in your own words.</p></div>
+        <div class="step"><span class="step-num">2</span><h4>It asks what's missing</h4><p>Only unanswered questions, never repeated.</p></div>
+        <div class="step"><span class="step-num">3</span><h4>Get 5 tailored ideas</h4><p>Each with a difficulty level, stack, and short overview.</p></div>
+        <div class="step"><span class="step-num">4</span><h4>Go deeper or save</h4><p>Open full details, or save favorites to build later.</p></div>
+      </div>
+    </section>
+
+    <section class="samples" id="samples">
+      <h2>A taste of what you'll get</h2>
+      <div class="project-grid">
+        <div class="project-card">
+          <span class="badge">Intermediate</span>
+          <h3>Real-Time Collaborative Code Editor</h3>
+          <div class="stack">React · WebSockets · CRDT</div>
+          <div class="overview">Multiplayer code editing with conflict-free syncing — demonstrates real-time systems design.</div>
+        </div>
+        <div class="project-card">
+          <span class="badge">Advanced</span>
+          <h3>Distributed Rate Limiter Dashboard</h3>
+          <div class="stack">Node.js · Redis · Docker</div>
+          <div class="overview">A visual dashboard for a token-bucket rate limiter across services — great backend systems talking point.</div>
+        </div>
+        <div class="project-card">
+          <span class="badge">Intermediate</span>
+          <h3>AI-Assisted Code Review Bot</h3>
+          <div class="stack">Python · GitHub API · LLMs</div>
+          <div class="overview">Automates PR review comments using an LLM — shows applied GenAI integration skills.</div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>© 2026 ProjectPilot AI — built with vanilla JS, no frameworks.</div>
+    </footer>
+  </div>
+
+  <!-- ===================== APP VIEW ===================== -->
+  <div id="appView" class="app" style="display:none;">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="logo">✨ ProjectPilot <span>AI</span></div>
+        <button class="btn-icon" id="backToLandingBtn" title="Back to home">⌂</button>
+      </div>
+
+      <button class="btn-new-chat" id="newChatBtn"><span>+</span> New Chat</button>
+
+      <div class="sidebar-section">
+        <div class="sidebar-section-title">Chat History</div>
+        <div class="chat-list" id="chatList"></div>
+      </div>
+
+      <div class="sidebar-section" id="savedSection">
+        <div class="sidebar-section-title">Saved Projects</div>
+        <div class="saved-list" id="savedList"></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="btn-icon mobile-only" id="openSidebarBtn">☰</button>
+        <div class="chat-title" id="chatTitleDisplay">New Chat</div>
+      </header>
+
+      <div class="chat-window" id="chatWindow">
+        <div class="empty-state" id="emptyState">
+          <h1>What are you building next?</h1>
+          <p>Tell me your skills, interests, and goals — I'll turn them into five resume-ready project ideas.</p>
+          <div class="suggestions">
+            <button class="suggestion-chip" data-text="I know HTML, CSS, JavaScript and React. I want AI projects for placements.">React + AI projects for placements</button>
+            <button class="suggestion-chip" data-text="I know Python and basic ML. I want intermediate data science projects.">Python / ML data science projects</button>
+            <button class="suggestion-chip" data-text="I know Java and Spring Boot. I want backend system design projects for interviews.">Backend system design in Java</button>
+          </div>
+        </div>
+        <div class="messages" id="messages"></div>
+      </div>
+
+      <form class="composer" id="composerForm">
+        <textarea id="composerInput" placeholder="Message ProjectPilot AI..." rows="1"></textarea>
+        <button type="submit" class="btn-send" id="sendBtn" aria-label="Send">➤</button>
+      </form>
+    </main>
+  </div>
+
+  <!-- Project Details Modal -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modalContent">
+      <button class="modal-close" id="modalCloseBtn">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Rename Chat Modal -->
+  <div class="modal-overlay" id="renameOverlay">
+    <div class="modal modal-small">
+      <h3>Rename chat</h3>
+      <input type="text" id="renameInput" class="rename-input" />
+      <div class="modal-actions">
+        <button class="btn-secondary" id="renameCancelBtn">Cancel</button>
+        <button class="btn-primary" id="renameSaveBtn">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
